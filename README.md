@@ -20,3 +20,5 @@ Students often miss workshops, seminars, and campus events or find out too late 
 * **Better Event Visibility:** Students can browse upcoming campus activities and check seat availability in one central place.
 * **Faster Schedule Updates:** Organizers can notify registered attendees immediately when a room, time, or agenda changes.
 * **Smoother Event Planning:** Helps clubs and coordinators estimate attendance accurately and manage spaces more effectively.
+
+* docs: finalize README.md layout on main
